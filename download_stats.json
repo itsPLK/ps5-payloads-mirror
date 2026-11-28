@@ -830,5 +830,13 @@
   "zftpd_v1.7.0.elf": {
     "download_count": 8903,
     "deleted_at": "2026-11-28"
+  },
+  "pldmgr_v0.6.3.elf": {
+    "download_count": 37537,
+    "deleted_at": "2026-11-28"
+  },
+  "ps5upload_v12.6.46.elf": {
+    "download_count": 4812,
+    "deleted_at": "2026-11-28"
   }
 }
