@@ -4,15 +4,15 @@
   "payloads": [
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.2.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.2.elf",
+      "filename": "ps5upload_v13.0.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.4.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.4/ps5upload-13.0.4.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
       "last_update": "2026-11-28",
-      "version": "v13.0.2",
+      "version": "v13.0.4",
       "category": "Networking & Servers",
-      "checksum": "50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309",
+      "checksum": "219663b0a24e9a48965c7dcc26aeaac52cd3c89d2ef22614c2cf05e5afa1a9f7",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {

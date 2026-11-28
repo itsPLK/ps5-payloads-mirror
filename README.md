@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.2` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-28` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.2.elf) |
+| **ps5upload** | `v13.0.4` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-28` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.4.elf) |
 | **pldmgr** | `v0.6.4` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-28` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf) |
 | **ps5-disk-space-analyzer** | `v1.0.0` | Storage usage by folder, game and file; delete, move, export report | `2026-11-28` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.0.elf) |
 | **zftpd** | `v1.7.1` | Zero-copy FTP/HTTP Server | `2026-11-27` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf) |
