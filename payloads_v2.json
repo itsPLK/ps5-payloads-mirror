@@ -51,7 +51,7 @@
       "description": "A toolkit for working with PS5 game dumps",
       "last_update": "2026-11-26",
       "version": "v0.6.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "420265c626d517ed433ecf360092dc28e1061fd0ac29346de488c41cde3ac0d2",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
@@ -64,7 +64,7 @@
       "description": "A file manager for PS5 with a web UI",
       "last_update": "2026-11-26",
       "version": "v1.15",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
@@ -90,7 +90,7 @@
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
       "last_update": "2026-11-20",
       "version": "v2.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
@@ -116,7 +116,7 @@
       "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "last_update": "2026-11-16",
       "version": "0.7.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
@@ -129,7 +129,7 @@
       "description": "USB save backup utility for jailbroken PS5’s",
       "last_update": "2026-11-15",
       "version": "v3",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "06897d7fb166c37329e6ac6c8904225abba03e847a5f705bf2c93963b1402794",
       "icon_key": "6b0563518b0f643c3123c8cd93b4fb329217b2433c92f75e58b71cf7e90a52e5"
     },
@@ -142,7 +142,7 @@
       "description": "Play PS4 fake PKGs on a jailbroken PS5 straight from a USB drive, without installing them.",
       "last_update": "2026-11-13",
       "version": "v0.8.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
@@ -182,7 +182,7 @@
       "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
       "last_update": "2026-11-08",
       "version": "1.7beta12",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
@@ -195,7 +195,7 @@
       "description": "Web-based game cheat trainer",
       "last_update": "2026-11-03",
       "version": "v0.18.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
@@ -221,7 +221,7 @@
       "description": "Prometheus exporter for a jailbroken PS5",
       "last_update": "2026-10-19",
       "version": "v0.3.1",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
@@ -247,7 +247,7 @@
       "description": "App patching system",
       "last_update": "2026-10-11",
       "version": "38108724867",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
       "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
     },
@@ -260,7 +260,7 @@
       "description": "Browse and install PKGs from USB, disc, or SMB shares directly on your PS5",
       "last_update": "2026-10-10",
       "version": "v1.5.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
@@ -273,7 +273,7 @@
       "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
       "last_update": "2026-10-03",
       "version": "v2.10",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -286,7 +286,7 @@
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
       "last_update": "2026-09-23",
       "version": "1.3.2",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
@@ -351,7 +351,7 @@
       "description": "Lightweight PS5 file manager, browser based",
       "last_update": "2026-08-11",
       "version": "v0.4.4",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
@@ -403,7 +403,7 @@
       "description": "A simple socket server that redirects /dev/klog to sockets connected on port 3232",
       "last_update": "2026-08-02",
       "version": "v0.9",
-      "category": "Networking & Servers",
+      "category": "Monitoring & Debugging",
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -428,7 +428,7 @@
       "description": "Lets you sideload system libraries into PS5 games",
       "last_update": "2026-04-30",
       "version": "0.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
