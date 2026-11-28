@@ -29,6 +29,19 @@
       "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
+      "name": "ps5-disk-space-analyzer",
+      "filename": "ps5-disk-space-analyzer_v1.0.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.0.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0/disk-space-analyzer-v1.0.0.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-11-28",
+      "version": "v1.0.0",
+      "category": "Files & Saves",
+      "checksum": "235a59bc4599ca6410c02c5d82f33b762bca9697d1ab16d8eb3bae8937f9e10f",
+      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
+    },
+    {
       "name": "zftpd",
       "filename": "zftpd_v1.7.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
@@ -67,6 +80,19 @@
       "category": "Files & Saves",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
+    },
+    {
+      "name": "PrefBar",
+      "filename": "PrefBar_v0.3.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+      "last_update": "2026-11-24",
+      "version": "v0.3.1",
+      "category": "Monitoring & Debugging",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
       "name": "WebKit-Autoloader-Installer",
@@ -200,6 +226,19 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "name": "ps5-smbd",
+      "filename": "ps5-smbd_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-smbd/releases",
+      "source_direct": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
+      "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+      "last_update": "2026-10-31",
+      "version": "v0.3.0",
+      "category": "Networking & Servers",
+      "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    },
+    {
       "name": "WelcomeHubActivator",
       "filename": "WelcomeHubActivator_v1.2.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
@@ -211,6 +250,19 @@
       "category": "Utilities & Tools",
       "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
       "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
+    },
+    {
+      "name": "ps5-homeassistant",
+      "filename": "ps5-homeassistant_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-homeassistant/releases",
+      "source_direct": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+      "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+      "last_update": "2026-10-23",
+      "version": "v0.3.0",
+      "category": "Monitoring & Debugging",
+      "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "name": "ps5-exporter",
