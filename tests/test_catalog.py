@@ -87,6 +87,9 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.filename_stem({'id': 'demo', 'name': 'Demo App',
                          'filename': 'odd.elf', 'version': 'v1'}), 'demo')
         self.assertEqual(catalog.filename_stem({'name': 'Demo App'}), 'demo-app')
+    def test_legacy_catalog_never_gets_names_with_spaces(self):
+        catalog.save_catalog([{'name': 'Demo App', 'filename': 'demo_v1.elf', 'version': 'v1'}])
+        self.assertEqual(json.loads(Path('payloads.json').read_text())[0]['name'], 'demo')
     def test_invalid_or_duplicate_ids_are_rejected_before_writing(self):
         for entries in ([{'name': 'A', 'id': 'Not Normalized'}],
                         [{'name': 'PrefBar'}, {'name': 'prefbar'}],

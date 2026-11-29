@@ -18,7 +18,7 @@
     },
     {
       "id": "ps5-disk-space-analyzer",
-      "name": "ps5-disk-space-analyzer",
+      "name": "Disk Space Analyzer",
       "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",

@@ -101,10 +101,18 @@ def load_catalog():
         return data.get('payloads', [])
     return data
 
+def legacy_entry(entry):
+    """An entry as the legacy catalog (payloads.json) publishes it: no id, and
+    no spaces in the name. A name with spaces (a v2 display name) is replaced
+    by the file name stem, which is what older Payload Manager versions saw."""
+    legacy = {k: v for k, v in entry.items() if k != 'id'}
+    if ' ' in legacy.get('name', ''):
+        legacy['name'] = filename_stem(entry)
+    return legacy
+
 def save_catalog(payloads):
     ensure_ids(payloads)
-    # The legacy catalog stays exactly as before: no ids.
-    atomic_json(CATALOG, [{k: v for k, v in p.items() if k != 'id'} for p in payloads])
+    atomic_json(CATALOG, [legacy_entry(p) for p in payloads])
     atomic_json(CATALOG_V2, {
         'name': 'PS5 Payloads',
         'icons_url': 'icons.json',
