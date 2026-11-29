@@ -160,6 +160,19 @@
       "icon_key": "6b0563518b0f643c3123c8cd93b4fb329217b2433c92f75e58b71cf7e90a52e5"
     },
     {
+      "name": "orbit-play-ps5",
+      "filename": "orbit-play-ps5_v0.8.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
+      "source": "https://github.com/saawant12/orbit-play-ps5/releases",
+      "source_direct": "https://github.com/saawant12/orbit-play-ps5/releases/download/v0.8.1/orbit-play-0.8.1-ps5.elf",
+      "description": "Remote Play helper for jailbroken PS5s (requires PC app)",
+      "last_update": "2026-11-14",
+      "version": "v0.8.1",
+      "category": "Networking & Servers",
+      "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
+      "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
+    },
+    {
       "name": "ps4mount",
       "filename": "ps4mount_v0.8.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.0.elf",
