@@ -4,16 +4,29 @@
   "payloads": [
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.4.elf",
+      "filename": "ps5upload_v13.0.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.4/ps5upload-13.0.4.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.5/ps5upload-13.0.5.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-11-28",
-      "version": "v13.0.4",
+      "last_update": "2026-11-29",
+      "version": "v13.0.5",
       "category": "Networking & Servers",
-      "checksum": "219663b0a24e9a48965c7dcc26aeaac52cd3c89d2ef22614c2cf05e5afa1a9f7",
+      "checksum": "a1be3bf9e3eac3a985f20c4e2b009b1e8ff24febf8f0686a948e6bb2c063126f",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "name": "ps5-disk-space-analyzer",
+      "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-11-29",
+      "version": "v1.0.1",
+      "category": "Files & Saves",
+      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
+      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
       "name": "pldmgr",
@@ -27,19 +40,6 @@
       "category": "Utilities & Tools",
       "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
       "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
-    },
-    {
-      "name": "ps5-disk-space-analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.0.0.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.0.elf",
-      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0/disk-space-analyzer-v1.0.0.elf",
-      "description": "Storage usage by folder, game and file; delete, move, export report",
-      "last_update": "2026-11-28",
-      "version": "v1.0.0",
-      "category": "Files & Saves",
-      "checksum": "235a59bc4599ca6410c02c5d82f33b762bca9697d1ab16d8eb3bae8937f9e10f",
-      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
       "name": "zftpd",

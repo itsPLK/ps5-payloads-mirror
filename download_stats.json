@@ -842,5 +842,13 @@
   "ps5upload_v13.0.2.elf": {
     "download_count": 1021,
     "deleted_at": "2026-11-28"
+  },
+  "ps5-disk-space-analyzer_v1.0.0.elf": {
+    "download_count": 98,
+    "deleted_at": "2026-11-29"
+  },
+  "ps5upload_v13.0.4.elf": {
+    "download_count": 582,
+    "deleted_at": "2026-11-29"
   }
 }
