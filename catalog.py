@@ -61,6 +61,21 @@ def validate_id(value):
                          f'e.g. {payload_id(value if isinstance(value, str) else "")!r}')
     return value
 
+def filename_stem(entry):
+    """The part of an entry's mirrored file name before `_<version>.<ext>`.
+
+    It stays what it was when the entry was added, so changing `name` (e.g. to
+    a display name with spaces) never renames the entry's files. Renaming would
+    break download URLs, split download stats, and stop Payload Manager
+    versions before 0.6.0 (which match installed payloads by file name) from
+    recognising installed copies. New entries fall back to the id.
+    """
+    base = (entry.get('filename') or '').rsplit('.', 1)[0]
+    suffix = '_' + (entry.get('version') or '')
+    if entry.get('version') and base.endswith(suffix) and len(base) > len(suffix):
+        return base[:-len(suffix)]
+    return entry.get('id') or payload_id(entry.get('name', ''))
+
 def ensure_ids(payloads):
     """Give every entry an explicit id (derived from name, as Payload Manager
     does today) and reject invalid or duplicate ids. Mutates entries."""

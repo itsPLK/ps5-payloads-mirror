@@ -74,6 +74,19 @@ class CatalogTests(unittest.TestCase):
         loaded[0]['name'] = 'PrefBar Renamed'
         catalog.save_catalog(loaded)
         self.assertEqual(catalog.load_catalog()[0]['id'], 'prefbar')
+    def test_file_names_do_not_follow_renames(self):
+        entry = {'id': 'ps5-disk-space-analyzer', 'name': 'ps5-disk-space-analyzer',
+                 'filename': 'ps5-disk-space-analyzer_v1.0.1.elf', 'version': 'v1.0.1'}
+        self.assertEqual(catalog.filename_stem(entry), 'ps5-disk-space-analyzer')
+        entry['name'] = 'Disk Space Analyzer'
+        self.assertEqual(catalog.filename_stem(entry), 'ps5-disk-space-analyzer')
+        # Existing mixed-case stems stay as they are.
+        self.assertEqual(catalog.filename_stem({'id': 'prefbar', 'name': 'PrefBar',
+                         'filename': 'PrefBar_v1.2.elf', 'version': 'v1.2'}), 'PrefBar')
+        # Unrecognisable or missing file names fall back to the id.
+        self.assertEqual(catalog.filename_stem({'id': 'demo', 'name': 'Demo App',
+                         'filename': 'odd.elf', 'version': 'v1'}), 'demo')
+        self.assertEqual(catalog.filename_stem({'name': 'Demo App'}), 'demo-app')
     def test_invalid_or_duplicate_ids_are_rejected_before_writing(self):
         for entries in ([{'name': 'A', 'id': 'Not Normalized'}],
                         [{'name': 'PrefBar'}, {'name': 'prefbar'}],

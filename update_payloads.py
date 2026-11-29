@@ -1,4 +1,4 @@
-from catalog import save_catalog, load_catalog
+from catalog import save_catalog, load_catalog, filename_stem
 import json
 import subprocess
 import re
@@ -357,13 +357,13 @@ def update_payloads(target_name=None):
             proposed_name = repo_name
             final_name = item.get("name", proposed_name)
             
-            # Format: final_name_version.ext
+            # Format: <stem>_<version>.<ext>; the stem never follows `name`.
             if is_zip:
                 ext = "elf"
             else:
                 ext = original_filename.rsplit('.', 1)[1] if '.' in original_filename else "bin"
             
-            new_filename = f"{final_name}_{new_version}.{ext}"
+            new_filename = f"{filename_stem(item)}_{new_version}.{ext}"
             
             filepath = os.path.join(PAYLOADS_DIR, new_filename)
             needs_download = (
