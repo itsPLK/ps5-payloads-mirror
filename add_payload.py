@@ -1,4 +1,4 @@
-from catalog import save_catalog, assign_icon, load_catalog
+from catalog import save_catalog, assign_icon, load_catalog, payload_id, validate_id
 import json
 import subprocess
 import re
@@ -57,7 +57,7 @@ def calculate_checksum(filepath):
         return None
 
 def reorder_item(item):
-    order = ["name", "filename", "url", "source", "source_direct", "asset_pattern", "extract_file", "description", "last_update", "version", "category", "checksum", "icon_key"]
+    order = ["id", "name", "filename", "url", "source", "source_direct", "asset_pattern", "extract_file", "description", "last_update", "version", "category", "checksum", "icon_key"]
     new_item = {}
     for key in order:
         if key in item:
@@ -93,6 +93,20 @@ def add_payload():
             print(f"  Warning: Failed to process icon ({e}). Skipping icon.")
 
     payloads = load_catalog()
+
+    # The id is permanent: Payload Manager matches installed payloads by it.
+    default_id = payload_id(repo)
+    payload_id_input = input(f"Payload ID (optional, press Enter for '{default_id}'): ").strip()
+    new_id = payload_id_input or default_id
+    try:
+        validate_id(new_id)
+    except ValueError as e:
+        print(f"Error: {e}")
+        return
+    existing_ids = {p.get("id") or payload_id(p.get("name", "")) for p in payloads}
+    if new_id in existing_ids:
+        print(f"Error: Payload ID '{new_id}' is already used in the catalog.")
+        return
 
     existing_categories = sorted(list(set(p.get("category", "Uncategorized") for p in payloads if "category" in p and p.get("category") != "Uncategorized")))
     if not existing_categories:
@@ -221,6 +235,7 @@ def add_payload():
 
     if success:
         new_item = {
+            "id": new_id,
             "name": repo,
             "filename": filename,
             "url": f"{BASE_URL}/{filename}",

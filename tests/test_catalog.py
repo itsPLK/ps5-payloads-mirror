@@ -50,5 +50,36 @@ class CatalogTests(unittest.TestCase):
         Path('payloads.json').unlink()
         Path('payloads_v2.json').write_text(json.dumps({'payloads': [{'name': 'Two'}]}))
         self.assertEqual(catalog.load_catalog(), [{'name': 'Two'}])
+    def test_load_catalog_prefers_v2_which_carries_ids(self):
+        catalog.save_catalog([{'name': 'One'}])
+        self.assertEqual(catalog.load_catalog(), [{'name': 'One', 'id': 'one'}])
+    def test_payload_id_matches_payload_manager_slot_slug(self):
+        # Expected values come from Payload Manager's slot_slug() in src/slot.c.
+        cases = {
+            'ps5-disk-space-analyzer': 'ps5-disk-space-analyzer', 'PrefBar': 'prefbar',
+            'ps5debug-NG': 'ps5debug-ng', 'Disk Space Analyzer': 'disk-space-analyzer',
+            'a..b': 'a.-b', 'a._b': 'a.-b', 'a-.b': 'a-.b', '_a': 'a', '-x-': 'x',
+            'v1.0': 'v1.0', 'ąb': 'b', '': 'payload', '...': 'payload', 'a' * 300: 'a' * 127,
+        }
+        for name, expected in cases.items():
+            self.assertEqual(catalog.payload_id(name), expected, name)
+    def test_ids_are_derived_in_v2_only_and_survive_renames(self):
+        entries = [{'name': 'PrefBar'}, {'name': 'other', 'id': 'custom-id'}]
+        catalog.save_catalog(entries)
+        v1 = json.loads(Path('payloads.json').read_text())
+        v2 = json.loads(Path('payloads_v2.json').read_text())['payloads']
+        self.assertTrue(all('id' not in entry for entry in v1))
+        self.assertEqual([e['id'] for e in v2], ['prefbar', 'custom-id'])
+        loaded = catalog.load_catalog()
+        loaded[0]['name'] = 'PrefBar Renamed'
+        catalog.save_catalog(loaded)
+        self.assertEqual(catalog.load_catalog()[0]['id'], 'prefbar')
+    def test_invalid_or_duplicate_ids_are_rejected_before_writing(self):
+        for entries in ([{'name': 'A', 'id': 'Not Normalized'}],
+                        [{'name': 'PrefBar'}, {'name': 'prefbar'}],
+                        [{'name': 'x', 'id': 'same'}, {'name': 'y', 'id': 'same'}]):
+            with self.assertRaises(ValueError):
+                catalog.save_catalog(entries)
+            self.assertFalse(Path('payloads_v2.json').exists())
 
 if __name__ == '__main__':unittest.main()

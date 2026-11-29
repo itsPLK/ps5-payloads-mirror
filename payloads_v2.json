@@ -3,6 +3,7 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.0.6.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.6.elf",
@@ -16,6 +17,7 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
       "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
@@ -29,6 +31,7 @@
       "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
+      "id": "pldmgr",
       "name": "pldmgr",
       "filename": "pldmgr_v0.6.4.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf",
@@ -42,6 +45,7 @@
       "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
+      "id": "zftpd",
       "name": "zftpd",
       "filename": "zftpd_v1.7.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
@@ -56,6 +60,7 @@
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
+      "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge_v0.6.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.0.elf",
@@ -69,6 +74,7 @@
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
+      "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
       "filename": "ps5-web-file-manager_v1.15.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
@@ -82,6 +88,7 @@
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
+      "id": "prefbar",
       "name": "PrefBar",
       "filename": "PrefBar_v0.3.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
@@ -95,6 +102,7 @@
       "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
+      "id": "webkit-autoloader-installer",
       "name": "WebKit-Autoloader-Installer",
       "filename": "WebKit-Autoloader-Installer_v0.8.4.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf",
@@ -108,6 +116,7 @@
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
+      "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr_v2.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.elf",
@@ -121,6 +130,7 @@
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
+      "id": "elfldr",
       "name": "elfldr",
       "filename": "elfldr_v0.28.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/elfldr_v0.28.elf",
@@ -134,6 +144,7 @@
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
+      "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "NeoEnabler_0.7.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_0.7.0.elf",
@@ -147,6 +158,7 @@
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
+      "id": "ps5save",
       "name": "PS5Save",
       "filename": "PS5Save_v3.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PS5Save_v3.elf",
@@ -160,6 +172,7 @@
       "icon_key": "6b0563518b0f643c3123c8cd93b4fb329217b2433c92f75e58b71cf7e90a52e5"
     },
     {
+      "id": "orbit-play-ps5",
       "name": "orbit-play-ps5",
       "filename": "orbit-play-ps5_v0.8.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
@@ -173,6 +186,7 @@
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
+      "id": "ps4mount",
       "name": "ps4mount",
       "filename": "ps4mount_v0.8.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.0.elf",
@@ -186,6 +200,7 @@
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
+      "id": "liveshell",
       "name": "LiveShell",
       "filename": "LiveShell_v1.7.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/LiveShell_v1.7.0.elf",
@@ -199,6 +214,7 @@
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
+      "id": "ftpsrv",
       "name": "ftpsrv",
       "filename": "ftpsrv_v0.22.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv_v0.22.elf",
@@ -212,6 +228,7 @@
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
+      "id": "shadowmountplus",
       "name": "ShadowMountPlus",
       "filename": "ShadowMountPlus_1.7beta12.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
@@ -226,6 +243,7 @@
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
+      "id": "cheatrunner",
       "name": "CheatRunner",
       "filename": "CheatRunner_v0.18.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf",
@@ -239,6 +257,7 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "id": "ps5-smbd",
       "name": "ps5-smbd",
       "filename": "ps5-smbd_v0.3.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
@@ -252,6 +271,7 @@
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
+      "id": "welcomehubactivator",
       "name": "WelcomeHubActivator",
       "filename": "WelcomeHubActivator_v1.2.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
@@ -265,6 +285,7 @@
       "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
     },
     {
+      "id": "ps5-homeassistant",
       "name": "ps5-homeassistant",
       "filename": "ps5-homeassistant_v0.3.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
@@ -278,6 +299,7 @@
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
+      "id": "ps5-exporter",
       "name": "ps5-exporter",
       "filename": "ps5-exporter_v0.3.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
@@ -291,6 +313,7 @@
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
+      "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionHEN_v0.9.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v0.9.0.elf",
@@ -304,6 +327,7 @@
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
+      "id": "ps-patch-system",
       "name": "ps-patch-system",
       "filename": "ps-patch-system_38108724867.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_38108724867.elf",
@@ -317,6 +341,7 @@
       "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
     },
     {
+      "id": "pkg-manager",
       "name": "PKG-Manager",
       "filename": "PKG-Manager_v1.5.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PKG-Manager_v1.5.1.elf",
@@ -330,6 +355,7 @@
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
+      "id": "ps5-app-dumper",
       "name": "ps5-app-dumper",
       "filename": "ps5-app-dumper_v2.10.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf",
@@ -343,6 +369,7 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
+      "id": "ps5debug-ng",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_1.3.2.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.2.elf",
@@ -356,6 +383,7 @@
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
+      "id": "kstuff-lite",
       "name": "kstuff-lite",
       "filename": "kstuff-lite_v1.11.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite_v1.11.elf",
@@ -369,6 +397,7 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
+      "id": "ftpsrv-drakmor",
       "name": "ftpsrv-drakmor",
       "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
@@ -382,6 +411,7 @@
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
+      "id": "ps5-linux-loader",
       "name": "ps5-linux-loader",
       "filename": "ps5-linux-loader_v2.5.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf",
@@ -395,6 +425,7 @@
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
+      "id": "ps5-date-time-sync",
       "name": "ps5-date-time-sync",
       "filename": "ps5-date-time-sync_v1.0.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
@@ -408,6 +439,7 @@
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
+      "id": "bfpilot",
       "name": "BFpilot",
       "filename": "BFpilot_v0.4.4.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/BFpilot_v0.4.4.elf",
@@ -421,6 +453,7 @@
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
+      "id": "nanodns",
       "name": "nanoDNS",
       "filename": "nanoDNS_0.4.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
@@ -434,6 +467,7 @@
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
+      "id": "websrv",
       "name": "websrv",
       "filename": "websrv_v0.34.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/websrv_v0.34.elf",
@@ -447,6 +481,7 @@
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
+      "id": "shsrv",
       "name": "shsrv",
       "filename": "shsrv_v0.20.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/shsrv_v0.20.elf",
@@ -460,6 +495,7 @@
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
+      "id": "klogsrv",
       "name": "klogsrv",
       "filename": "klogsrv_v0.9.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/klogsrv_v0.9.elf",
@@ -473,6 +509,7 @@
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
+      "id": "lapy-jb-daemon",
       "name": "Lapy-JB-Daemon",
       "filename": "Lapy-JB-Daemon_v1.2.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf",
@@ -485,6 +522,7 @@
       "checksum": "13559b858fc33cc7fa3dc89e10dccf139070d99ee5d378dd75c969293700799e"
     },
     {
+      "id": "backpork",
       "name": "BackPork",
       "filename": "BackPork_0.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf",
@@ -498,6 +536,7 @@
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
     {
+      "id": "etahen",
       "name": "etaHEN",
       "filename": "etaHEN_2.5B.bin",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin",

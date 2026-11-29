@@ -22,8 +22,62 @@ def atomic_json(path, value):
         if os.path.exists(temporary):
             os.unlink(temporary)
 
+# Payload Manager keeps one slot per (id, source); the id must never change
+# once published, or installed copies stop matching their catalog entry.
+ID_MAX_LEN = 127  # RepoPayload.id is char[128] in Payload Manager
+
+def payload_id(text):
+    """Exact port of Payload Manager's slot_slug() (src/slot.c).
+
+    Payload Manager derives this from `name` when an entry has no `id`, so the
+    output must match it byte for byte: ASCII only, lowercase, runs of other
+    bytes become one '-', '.' and '_' kept unless leading or after a '.',
+    trailing '-', '.', '_' stripped, 'payload' if nothing is left.
+    """
+    out = []
+    last_dash = True
+    for byte in (text or '').encode('utf-8'):
+        if len(out) >= ID_MAX_LEN:
+            break
+        c = chr(byte)
+        if byte < 128 and c.isalnum():
+            out.append(c.lower())
+            last_dash = False
+        elif c in '._' and out and out[-1] != '.':
+            out.append(c)
+            last_dash = False
+        elif not last_dash:
+            out.append('-')
+            last_dash = True
+    while out and out[-1] in '-._':
+        out.pop()
+    return ''.join(out) or 'payload'
+
+def validate_id(value):
+    """An explicit id must already be in normalized form, so Payload Manager
+    stores it unchanged (slot keys are built from slot_slug(id))."""
+    if not isinstance(value, str) or not value or payload_id(value) != value:
+        raise ValueError(f'Invalid payload id {value!r}: use lowercase [a-z0-9._-], '
+                         f'e.g. {payload_id(value if isinstance(value, str) else "")!r}')
+    return value
+
+def ensure_ids(payloads):
+    """Give every entry an explicit id (derived from name, as Payload Manager
+    does today) and reject invalid or duplicate ids. Mutates entries."""
+    seen = {}
+    for entry in payloads:
+        if not entry.get('id'):
+            entry['id'] = payload_id(entry.get('name', ''))
+        validate_id(entry['id'])
+        if entry['id'] in seen:
+            raise ValueError(f"Duplicate payload id {entry['id']!r}: "
+                             f"{seen[entry['id']]!r} and {entry.get('name')!r}")
+        seen[entry['id']] = entry.get('name')
+    return payloads
+
 def load_catalog():
-    target = CATALOG if CATALOG.exists() else CATALOG_V2
+    # v2 is the only catalog that carries ids, so it is the source of truth.
+    target = CATALOG_V2 if CATALOG_V2.exists() else CATALOG
     if not target.exists():
         return []
     with open(target, 'r', encoding='utf-8') as f:
@@ -33,11 +87,13 @@ def load_catalog():
     return data
 
 def save_catalog(payloads):
-    atomic_json(CATALOG, payloads)
+    ensure_ids(payloads)
+    # The legacy catalog stays exactly as before: no ids.
+    atomic_json(CATALOG, [{k: v for k, v in p.items() if k != 'id'} for p in payloads])
     atomic_json(CATALOG_V2, {
         'name': 'PS5 Payloads',
         'icons_url': 'icons.json',
-        'payloads': payloads,
+        'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
     })
 
 def load_icons():
