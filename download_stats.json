@@ -854,5 +854,25 @@
   "ps5upload_v13.0.5.elf": {
     "download_count": 1342,
     "deleted_at": "2026-11-29"
+  },
+  "ps5-disk-space-analyzer_v1.0.1.elf": {
+    "download_count": 1722,
+    "deleted_at": "2026-11-30"
+  },
+  "ps5-dump-forge_v0.6.0.elf": {
+    "download_count": 5415,
+    "deleted_at": "2026-11-30"
+  },
+  "ps5debug-NG_1.3.2.elf": {
+    "download_count": 20755,
+    "deleted_at": "2026-11-30"
+  },
+  "PS5Save_v3.elf": {
+    "download_count": 6102,
+    "deleted_at": "2026-11-30"
+  },
+  "ps5upload_v13.0.6.elf": {
+    "download_count": 7179,
+    "deleted_at": "2026-11-30"
   }
 }
