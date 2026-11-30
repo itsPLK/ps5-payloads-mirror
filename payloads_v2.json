@@ -5,15 +5,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.9.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.9.elf",
+      "filename": "ps5upload_v13.0.14.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.14.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.14/ps5upload-13.0.14.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
       "last_update": "2026-11-30",
-      "version": "v13.0.9",
+      "version": "v13.0.14",
       "category": "Networking & Servers",
-      "checksum": "e8c9ad42e763639a7b53b1c3ae3f55f5bbe041a03ecd0e2c9d0c935be01c434c",
+      "checksum": "2cff3426e0704df8697ef8f6bd43d933b3483ac8af0f2fd4bfb505d98dce1251",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -33,16 +33,30 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.3.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.3.1.elf",
+      "filename": "ps5-disk-space-analyzer_v1.4.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.4.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.4.1/disk-space-analyzer-v1.4.1.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
-      "last_update": "2026-11-29",
-      "version": "v1.3.1",
+      "last_update": "2026-11-30",
+      "version": "v1.4.1",
       "category": "Files & Saves",
-      "checksum": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a",
+      "checksum": "7fbb22afb3063b0fc9ae70ff0faffecd09c7c58c182e92be0b5a6f9c359a6487",
       "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
+    },
+    {
+      "id": "pldmgr",
+      "name": "pldmgr",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf",
+      "source": "https://github.com/itsPLK/pldmgr/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-11-30",
+      "version": "v0.6.5",
+      "category": "Utilities & Tools",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
       "id": "ps5-dump-forge",
@@ -85,20 +99,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
-    },
-    {
-      "id": "pldmgr",
-      "name": "pldmgr",
-      "filename": "pldmgr_v0.6.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf",
-      "source": "https://github.com/itsPLK/pldmgr/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "last_update": "2026-11-28",
-      "version": "v0.6.4",
-      "category": "Utilities & Tools",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
-      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
       "id": "zftpd",
