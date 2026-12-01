@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.14` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.14.elf) |
+| **ps5upload** | `v13.0.16` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.16.elf) |
 | **kstuff-ng** | `v1.00` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `2026-11-30` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.00.elf) |
 | **Disk Space Analyzer** | `v1.4.1` | Storage usage by folder, game and file; delete, move, export report | `2026-11-30` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.4.1.elf) |
 | **pldmgr** | `v0.6.5` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-30` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf) |
