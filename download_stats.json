@@ -890,5 +890,21 @@
   "ps5upload_v13.0.16.elf": {
     "download_count": 7611,
     "deleted_at": "2026-12-02"
+  },
+  "kstuff-ng_v1.02.elf": {
+    "download_count": 10468,
+    "deleted_at": "2026-12-04"
+  },
+  "onionHEN_v0.9.0.elf": {
+    "download_count": 86056,
+    "deleted_at": "2026-12-04"
+  },
+  "ps5-disk-space-analyzer_v1.5.0.elf": {
+    "download_count": 2217,
+    "deleted_at": "2026-12-04"
+  },
+  "ps5upload_v13.0.20.elf": {
+    "download_count": 6583,
+    "deleted_at": "2026-12-04"
   }
 }
