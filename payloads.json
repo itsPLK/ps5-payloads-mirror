@@ -1,15 +1,15 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.4.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.4.elf",
+    "filename": "ps5upload_v13.1.8.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.8.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-05",
-    "version": "v13.1.4",
+    "last_update": "2026-12-06",
+    "version": "v13.1.8",
     "category": "Networking & Servers",
-    "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227",
+    "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
   },
   {
@@ -24,6 +24,19 @@
     "category": "Utilities & Tools",
     "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
     "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
+  },
+  {
+    "name": "ps5-dump-forge",
+    "filename": "ps5-dump-forge_v0.6.2.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf",
+    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+    "description": "A toolkit for working with PS5 game dumps",
+    "last_update": "2026-12-05",
+    "version": "v0.6.2",
+    "category": "Games",
+    "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+    "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
   },
   {
     "name": "kstuff-ng",
@@ -63,19 +76,6 @@
     "category": "System & Jailbreak",
     "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
     "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-  },
-  {
-    "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge_v0.6.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.1.elf",
-    "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
-    "description": "A toolkit for working with PS5 game dumps",
-    "last_update": "2026-11-29",
-    "version": "v0.6.1",
-    "category": "Games",
-    "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-    "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
   },
   {
     "name": "PS5Save",
