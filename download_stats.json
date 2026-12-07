@@ -942,5 +942,17 @@
   "ps5upload_v13.1.8.elf": {
     "download_count": 6246,
     "deleted_at": "2026-12-07"
+  },
+  "garlic-savemgr_v2.0.elf": {
+    "download_count": 18693,
+    "deleted_at": "2026-12-07"
+  },
+  "ps5upload_v13.1.12.elf": {
+    "download_count": 2991,
+    "deleted_at": "2026-12-07"
+  },
+  "WebKit-Autoloader-Installer_v0.8.4.elf": {
+    "download_count": 70630,
+    "deleted_at": "2026-12-07"
   }
 }
