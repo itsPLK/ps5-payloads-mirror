@@ -1,16 +1,42 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.8.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.8.elf",
+    "filename": "ps5upload_v13.1.12.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.12.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-06",
-    "version": "v13.1.8",
+    "last_update": "2026-12-07",
+    "version": "v13.1.12",
     "category": "Networking & Servers",
-    "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
+    "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta3.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-07",
+    "version": "v1.0.0-beta3",
+    "category": "System & Jailbreak",
+    "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+    "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+  },
+  {
+    "name": "ps5-web-file-manager",
+    "filename": "ps5-web-file-manager_v1.15b.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15b.elf",
+    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
+    "description": "A file manager for PS5 with a web UI",
+    "last_update": "2026-12-07",
+    "version": "v1.15b",
+    "category": "Files & Saves",
+    "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+    "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
     "name": "pldmgr",
@@ -65,19 +91,6 @@
     "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
   },
   {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta2.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta2.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-03",
-    "version": "v1.0.0-beta2",
-    "category": "System & Jailbreak",
-    "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-    "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-  },
-  {
     "name": "PS5Save",
     "filename": "PS5Save_v4.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PS5Save_v4.elf",
@@ -116,19 +129,6 @@
     "category": "Networking & Servers",
     "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
     "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-  },
-  {
-    "name": "ps5-web-file-manager",
-    "filename": "ps5-web-file-manager_v1.15.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
-    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
-    "description": "A file manager for PS5 with a web UI",
-    "last_update": "2026-11-26",
-    "version": "v1.15",
-    "category": "Files & Saves",
-    "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-    "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
     "name": "PrefBar",
