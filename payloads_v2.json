@@ -45,6 +45,20 @@
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader_v1.3.31.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.3.31.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-07",
+      "version": "v1.3.31",
+      "category": "Loaders",
+      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
       "id": "pldmgr",
       "name": "pldmgr",
       "filename": "pldmgr_v0.6.6.elf",
@@ -176,7 +190,7 @@
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr_v2.0.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.elf",
-      "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
       "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0/garlic-savemgr.elf",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
       "last_update": "2026-11-20",
