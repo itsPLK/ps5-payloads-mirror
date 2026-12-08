@@ -954,5 +954,17 @@
   "WebKit-Autoloader-Installer_v0.8.4.elf": {
     "download_count": 70630,
     "deleted_at": "2026-12-07"
+  },
+  "NeoEnabler_0.7.0.elf": {
+    "download_count": 6932,
+    "deleted_at": "2026-12-08"
+  },
+  "ps-patch-system_38108724867.elf": {
+    "download_count": 41823,
+    "deleted_at": "2026-12-08"
+  },
+  "ps5upload_v13.1.13.elf": {
+    "download_count": 4644,
+    "deleted_at": "2026-12-08"
   }
 }

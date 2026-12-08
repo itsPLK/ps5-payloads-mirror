@@ -1,16 +1,42 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.13.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.13.elf",
+    "filename": "ps5upload_v13.1.17.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.17.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.17/ps5upload-13.1.17.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-07",
-    "version": "v13.1.13",
+    "last_update": "2026-12-08",
+    "version": "v13.1.17",
     "category": "Networking & Servers",
-    "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81",
+    "checksum": "449e393045f7ada883a78c19fd1596220159d0e4bf05f17e7502d6c25349d944",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "NeoEnabler",
+    "filename": "NeoEnabler_v0.8.0.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.8.0.elf",
+    "source": "https://github.com/gasb07/NeoEnabler/releases",
+    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
+    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+    "last_update": "2026-12-08",
+    "version": "v0.8.0",
+    "category": "Games",
+    "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
+    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+  },
+  {
+    "name": "ps-patch-system",
+    "filename": "ps-patch-system_48007192576.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_48007192576.elf",
+    "source": "https://github.com/illusionyy/ps-patch-system/releases",
+    "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-prospero.elf",
+    "description": "App patching system",
+    "last_update": "2026-12-08",
+    "version": "48007192576",
+    "category": "Games",
+    "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
+    "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
   },
   {
     "name": "onionHEN",
@@ -196,19 +222,6 @@
     "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
   },
   {
-    "name": "NeoEnabler",
-    "filename": "NeoEnabler_0.7.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_0.7.0.elf",
-    "source": "https://github.com/gasb07/NeoEnabler/releases",
-    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-    "last_update": "2026-11-16",
-    "version": "0.7.0",
-    "category": "Games",
-    "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
-    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
-  },
-  {
     "name": "orbit-play-ps5",
     "filename": "orbit-play-ps5_v0.8.1.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
@@ -352,19 +365,6 @@
     "category": "Monitoring & Debugging",
     "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
     "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-  },
-  {
-    "name": "ps-patch-system",
-    "filename": "ps-patch-system_38108724867.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_38108724867.elf",
-    "source": "https://github.com/illusionyy/ps-patch-system/releases",
-    "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
-    "description": "App patching system",
-    "last_update": "2026-10-11",
-    "version": "38108724867",
-    "category": "Games",
-    "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
-    "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
   },
   {
     "name": "PKG-Manager",
