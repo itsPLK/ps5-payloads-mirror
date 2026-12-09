@@ -3,17 +3,31 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5-exporter",
+      "name": "ps5-exporter",
+      "filename": "ps5-exporter_v0.3.2.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.2.elf",
+      "source": "https://github.com/Marice/ps5-exporter/releases",
+      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
+      "description": "Prometheus exporter for a jailbroken PS5",
+      "last_update": "2026-12-09",
+      "version": "v0.3.2",
+      "category": "Monitoring & Debugging",
+      "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.17.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.17.elf",
+      "filename": "ps5upload_v13.1.20.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.20.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.17/ps5upload-13.1.17.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
       "last_update": "2026-12-08",
-      "version": "v13.1.17",
+      "version": "v13.1.20",
       "category": "Networking & Servers",
-      "checksum": "449e393045f7ada883a78c19fd1596220159d0e4bf05f17e7502d6c25349d944",
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -381,20 +395,6 @@
       "version": "v0.3.0",
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
-      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-    },
-    {
-      "id": "ps5-exporter",
-      "name": "ps5-exporter",
-      "filename": "ps5-exporter_v0.3.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
-      "source": "https://github.com/Marice/ps5-exporter/releases",
-      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
-      "description": "Prometheus exporter for a jailbroken PS5",
-      "last_update": "2026-10-19",
-      "version": "v0.3.1",
-      "category": "Monitoring & Debugging",
-      "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
