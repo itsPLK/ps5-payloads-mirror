@@ -974,5 +974,21 @@
   "ps5upload_v13.1.17.elf": {
     "download_count": 6808,
     "deleted_at": "2026-12-09"
+  },
+  "onionHEN_v1.0.0-beta3.elf": {
+    "download_count": 15385,
+    "deleted_at": "2026-12-10"
+  },
+  "ps5-dump-forge_v0.6.2.elf": {
+    "download_count": 5832,
+    "deleted_at": "2026-12-10"
+  },
+  "ps5-web-file-manager_v1.15b.elf": {
+    "download_count": 11032,
+    "deleted_at": "2026-12-10"
+  },
+  "ps5upload_v13.1.20.elf": {
+    "download_count": 6479,
+    "deleted_at": "2026-12-10"
   }
 }
