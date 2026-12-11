@@ -990,5 +990,13 @@
   "ps5upload_v13.1.20.elf": {
     "download_count": 6479,
     "deleted_at": "2026-12-10"
+  },
+  "onionHEN_v1.0.0-beta4.elf": {
+    "download_count": 5510,
+    "deleted_at": "2026-12-11"
+  },
+  "ps5upload_v13.1.24.elf": {
+    "download_count": 5534,
+    "deleted_at": "2026-12-11"
   }
 }
