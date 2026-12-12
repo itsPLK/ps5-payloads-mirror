@@ -998,5 +998,13 @@
   "ps5upload_v13.1.24.elf": {
     "download_count": 5534,
     "deleted_at": "2026-12-11"
+  },
+  "ps5-dump-forge_v0.6.3.elf": {
+    "download_count": 3555,
+    "deleted_at": "2026-12-12"
+  },
+  "ps5upload_v13.1.28.elf": {
+    "download_count": 5658,
+    "deleted_at": "2026-12-12"
   }
 }
