@@ -1,5 +1,31 @@
 [
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.05.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+    "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+    "last_update": "2026-12-16",
+    "version": "v1.05",
+    "category": "System & Jailbreak",
+    "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+    "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+  },
+  {
+    "name": "PrefBar",
+    "filename": "PrefBar_v0.4.0.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.0.elf",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "last_update": "2026-12-16",
+    "version": "v0.4.0",
+    "category": "Monitoring & Debugging",
+    "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+    "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.38.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
@@ -130,19 +156,6 @@
     "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
   },
   {
-    "name": "kstuff-ng",
-    "filename": "kstuff-ng_v1.04.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.04.elf",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-    "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-    "last_update": "2026-12-04",
-    "version": "v1.04",
-    "category": "System & Jailbreak",
-    "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-    "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
-  },
-  {
     "name": "ps5-disk-space-analyzer",
     "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
@@ -207,19 +220,6 @@
     "category": "Networking & Servers",
     "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
     "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-  },
-  {
-    "name": "PrefBar",
-    "filename": "PrefBar_v0.3.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
-    "source": "https://github.com/X1NONs/PrefBar/releases",
-    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-    "last_update": "2026-11-24",
-    "version": "v0.3.1",
-    "category": "Monitoring & Debugging",
-    "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-    "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
   },
   {
     "name": "elfldr",
