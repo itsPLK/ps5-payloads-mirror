@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.40` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-17` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.40.elf) |
+| **ps5upload** | `v13.1.44` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.44.elf) |
 | **onionHEN** | `v1.0.0-beta9` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-17` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf) |
 | **garlic-savemgr** | `v2.0.6` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-17` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.6.elf) |
 | **kstuff-ng** | `v1.05` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
