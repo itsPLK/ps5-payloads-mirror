@@ -1058,5 +1058,21 @@
   "ps5upload_v13.1.40.elf": {
     "download_count": 5245,
     "deleted_at": "2026-12-19"
+  },
+  "BFpilot_v0.4.4.elf": {
+    "download_count": 62234,
+    "deleted_at": "2026-12-20"
+  },
+  "garlic-savemgr_v2.0.6.elf": {
+    "download_count": 5365,
+    "deleted_at": "2026-12-20"
+  },
+  "ps5-dump-forge_v0.6.4.elf": {
+    "download_count": 6668,
+    "deleted_at": "2026-12-20"
+  },
+  "ps5upload_v13.1.44.elf": {
+    "download_count": 5490,
+    "deleted_at": "2026-12-20"
   }
 }
