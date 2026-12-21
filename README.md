@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.47` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-20` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.47.elf) |
+| **ps5upload** | `v13.1.51` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-21` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.51.elf) |
 | **garlic-savemgr** | `v2.0.8` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-19` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf) |
 | **ps5-dump-forge** | `v0.7.0` | A toolkit for working with PS5 game dumps | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **BFpilot** | `v0.5.0` | Lightweight PS5 file manager, browser based | `2026-12-19` | [Source](https://github.com/ItsBlurf/BFpilot/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/BFpilot_v0.5.0.elf) |
