@@ -1090,5 +1090,17 @@
   "ps5upload_v13.1.51.elf": {
     "download_count": 4641,
     "deleted_at": "2026-12-22"
+  },
+  "ps5-dump-forge_v0.7.0.elf": {
+    "download_count": 3776,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5-web-file-manager_v1.17.elf": {
+    "download_count": 31213,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5upload_v13.1.53.elf": {
+    "download_count": 4883,
+    "deleted_at": "2026-12-23"
   }
 }
