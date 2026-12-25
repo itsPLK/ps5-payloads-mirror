@@ -3,32 +3,89 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "garlic-savemgr",
+      "name": "garlic-savemgr",
+      "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-25",
+      "version": "v2.0.8-sdk-src",
+      "category": "Files & Saves",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "PSWloader_v1.4.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.1.elf",
+      "filename": "PSWloader_v1.4.12.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.12.elf",
       "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
       "last_update": "2026-12-24",
-      "version": "v1.4.1",
+      "version": "v1.4.12",
       "category": "Loaders",
-      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
+      "checksum": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927",
       "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.57.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
+      "filename": "ps5upload_v14.0.2.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-23",
-      "version": "v13.1.57",
+      "last_update": "2026-12-24",
+      "version": "v14.0.2",
       "category": "Networking & Servers",
-      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
+      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "PrefBar_v0.4.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.1.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+      "last_update": "2026-12-24",
+      "version": "v0.4.1",
+      "category": "Monitoring & Debugging",
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+    },
+    {
+      "id": "zftpd",
+      "name": "zftpd",
+      "filename": "zftpd_1.7.2.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_1.7.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "asset_pattern": "zhttp",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-24",
+      "version": "1.7.2",
+      "category": "Networking & Servers",
+      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS",
+      "filename": "nanoDNS_0.4a.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "description": "Local DNS proxy server",
+      "last_update": "2026-12-24",
+      "version": "0.4a",
+      "category": "Networking & Servers",
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "ps5-dump-forge",
@@ -88,6 +145,20 @@
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
+      "id": "ftpsrv-drakmor",
+      "name": "ftpsrv-drakmor",
+      "filename": "ftpsrv-drakmor_1.16.1-ng.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16.1-ng.elf",
+      "source": "https://github.com/drakmor/ftpsrv/releases",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
+      "description": "drakmor's fork of ftpsrv",
+      "last_update": "2026-12-22",
+      "version": "1.16.1-ng",
+      "category": "Networking & Servers",
+      "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
       "id": "bfpilot",
       "name": "BFpilot",
       "filename": "BFpilot_v0.5.1.elf",
@@ -116,20 +187,6 @@
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
-      "id": "garlic-savemgr",
-      "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.8.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-19",
-      "version": "v2.0.8",
-      "category": "Files & Saves",
-      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng_v1.05.elf",
@@ -142,20 +199,6 @@
       "category": "System & Jailbreak",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
-    },
-    {
-      "id": "prefbar",
-      "name": "PrefBar",
-      "filename": "PrefBar_v0.4.0.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.4.0.elf",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
-      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-      "last_update": "2026-12-16",
-      "version": "v0.4.0",
-      "category": "Monitoring & Debugging",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
-      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
       "id": "ftpsrv",
@@ -282,21 +325,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
-    },
-    {
-      "id": "zftpd",
-      "name": "zftpd",
-      "filename": "zftpd_v1.7.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
-      "asset_pattern": "zhttp",
-      "description": "Zero-copy FTP/HTTP Server",
-      "last_update": "2026-11-27",
-      "version": "v1.7.1",
-      "category": "Networking & Servers",
-      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "elfldr",
@@ -454,20 +482,6 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
-      "id": "ftpsrv-drakmor",
-      "name": "ftpsrv-drakmor",
-      "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
-      "source": "https://github.com/drakmor/ftpsrv/releases",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
-      "description": "drakmor's fork of ftpsrv",
-      "last_update": "2026-09-20",
-      "version": "1.16-ng-stable",
-      "category": "Networking & Servers",
-      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
       "id": "ps5-linux-loader",
       "name": "ps5-linux-loader",
       "filename": "ps5-linux-loader_v2.5.elf",
@@ -494,20 +508,6 @@
       "category": "Utilities & Tools",
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-    },
-    {
-      "id": "nanodns",
-      "name": "nanoDNS",
-      "filename": "nanoDNS_0.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
-      "source": "https://github.com/drakmor/nanoDNS/releases",
-      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "description": "Local DNS proxy server",
-      "last_update": "2026-08-04",
-      "version": "0.4",
-      "category": "Networking & Servers",
-      "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420",
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "websrv",

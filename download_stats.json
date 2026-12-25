@@ -1122,5 +1122,33 @@
   "WelcomeHubActivator_v1.2.0.elf": {
     "download_count": 12426,
     "deleted_at": "2026-12-24"
+  },
+  "ftpsrv-drakmor_1.16-ng-stable.elf": {
+    "download_count": 40607,
+    "deleted_at": "2026-12-25"
+  },
+  "garlic-savemgr_v2.0.8.elf": {
+    "download_count": 10860,
+    "deleted_at": "2026-12-25"
+  },
+  "nanoDNS_0.4.elf": {
+    "download_count": 214950,
+    "deleted_at": "2026-12-25"
+  },
+  "PrefBar_v0.4.0.elf": {
+    "download_count": 7018,
+    "deleted_at": "2026-12-25"
+  },
+  "ps5upload_v13.1.57.elf": {
+    "download_count": 7627,
+    "deleted_at": "2026-12-25"
+  },
+  "PSWloader_v1.4.1.elf": {
+    "download_count": 1151,
+    "deleted_at": "2026-12-25"
+  },
+  "zftpd_v1.7.1.elf": {
+    "download_count": 7409,
+    "deleted_at": "2026-12-25"
   }
 }
