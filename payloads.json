@@ -1,5 +1,45 @@
 [
   {
+    "name": "PSWloader",
+    "filename": "PSWloader_v1.4.2.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.2.elf",
+    "source": "https://github.com/mr-Native/PSWloader/releases",
+    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
+    "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+    "last_update": "2026-12-26",
+    "version": "v1.4.2",
+    "category": "Loaders",
+    "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
+    "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+  },
+  {
+    "name": "ps5upload",
+    "filename": "ps5upload_v14.0.6.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.6.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+    "last_update": "2026-12-26",
+    "version": "v14.0.6",
+    "category": "Networking & Servers",
+    "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683",
+    "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "zftpd",
+    "filename": "zftpd_v1.8.0.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.0.elf",
+    "source": "https://github.com/seregonwar/zftpd/releases",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+    "asset_pattern": "zhttp",
+    "description": "Zero-copy FTP/HTTP Server",
+    "last_update": "2026-12-26",
+    "version": "v1.8.0",
+    "category": "Networking & Servers",
+    "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+  },
+  {
     "name": "garlic-savemgr",
     "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
@@ -13,30 +53,17 @@
     "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
   },
   {
-    "name": "PSWloader",
-    "filename": "PSWloader_v1.4.12.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.12.elf",
-    "source": "https://github.com/mr-Native/PSWloader/releases",
-    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
-    "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-    "last_update": "2026-12-24",
-    "version": "v1.4.12",
-    "category": "Loaders",
-    "checksum": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927",
-    "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
-  },
-  {
-    "name": "ps5upload",
-    "filename": "ps5upload_v14.0.2.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
-    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-24",
-    "version": "v14.0.2",
-    "category": "Networking & Servers",
-    "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
-    "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    "name": "ps5debug-NG",
+    "filename": "ps5debug-NG_1.3.4.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.4.elf",
+    "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
+    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+    "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
+    "last_update": "2026-12-25",
+    "version": "1.3.4",
+    "category": "Monitoring & Debugging",
+    "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+    "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
   },
   {
     "name": "PrefBar",
@@ -50,20 +77,6 @@
     "category": "Monitoring & Debugging",
     "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
     "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
-  },
-  {
-    "name": "zftpd",
-    "filename": "zftpd_1.7.2.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_1.7.2.elf",
-    "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-    "asset_pattern": "zhttp",
-    "description": "Zero-copy FTP/HTTP Server",
-    "last_update": "2026-12-24",
-    "version": "1.7.2",
-    "category": "Networking & Servers",
-    "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
-    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
   },
   {
     "name": "nanoDNS",
@@ -286,19 +299,6 @@
     "category": "Files & Saves",
     "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
     "icon_key": "6b0563518b0f643c3123c8cd93b4fb329217b2433c92f75e58b71cf7e90a52e5"
-  },
-  {
-    "name": "ps5debug-NG",
-    "filename": "ps5debug-NG_1.3.3.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
-    "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
-    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
-    "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
-    "last_update": "2026-11-29",
-    "version": "1.3.3",
-    "category": "Monitoring & Debugging",
-    "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-    "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
   },
   {
     "name": "elfldr",
