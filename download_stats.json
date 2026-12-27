@@ -1166,5 +1166,37 @@
   "zftpd_1.7.2.elf": {
     "download_count": 2149,
     "deleted_at": "2026-12-26"
+  },
+  "BFpilot_v0.5.1.elf": {
+    "download_count": 14733,
+    "deleted_at": "2026-12-27"
+  },
+  "CheatRunner_v0.18.1.elf": {
+    "download_count": 65034,
+    "deleted_at": "2026-12-27"
+  },
+  "kstuff-ng_v1.05.elf": {
+    "download_count": 71767,
+    "deleted_at": "2026-12-27"
+  },
+  "PrefBar_v0.4.1.elf": {
+    "download_count": 5916,
+    "deleted_at": "2026-12-27"
+  },
+  "ps5upload_v14.0.6.elf": {
+    "download_count": 11109,
+    "deleted_at": "2026-12-27"
+  },
+  "PSWloader_v1.4.2.elf": {
+    "download_count": 1178,
+    "deleted_at": "2026-12-27"
+  },
+  "WelcomeHubActivator_v1.3.0.elf": {
+    "download_count": 4247,
+    "deleted_at": "2026-12-27"
+  },
+  "zftpd_v1.8.0.elf": {
+    "download_count": 2126,
+    "deleted_at": "2026-12-27"
   }
 }
