@@ -1198,5 +1198,29 @@
   "zftpd_v1.8.0.elf": {
     "download_count": 2126,
     "deleted_at": "2026-12-27"
+  },
+  "garlic-savemgr_v2.0.8-sdk-src.elf": {
+    "download_count": 10141,
+    "deleted_at": "2026-12-28"
+  },
+  "NeoEnabler_v0.8.0.elf": {
+    "download_count": 10285,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5-dump-forge_v0.7.2.elf": {
+    "download_count": 8611,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5-linux-loader_v2.5.elf": {
+    "download_count": 32588,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5debug-NG_1.3.4.elf": {
+    "download_count": 10456,
+    "deleted_at": "2026-12-28"
+  },
+  "ps5upload_v14.0.10.elf": {
+    "download_count": 11571,
+    "deleted_at": "2026-12-28"
   }
 }
