@@ -1222,5 +1222,21 @@
   "ps5upload_v14.0.10.elf": {
     "download_count": 11571,
     "deleted_at": "2026-12-28"
+  },
+  "PKG-Manager_v1.5.1.elf": {
+    "download_count": 132646,
+    "deleted_at": "2026-12-29"
+  },
+  "pldmgr_v0.6.6.elf": {
+    "download_count": 65558,
+    "deleted_at": "2026-12-29"
+  },
+  "ps5upload_v14.0.14.elf": {
+    "download_count": 11032,
+    "deleted_at": "2026-12-29"
+  },
+  "WebKit-Autoloader-Installer_v0.9.0.elf": {
+    "download_count": 93937,
+    "deleted_at": "2026-12-29"
   }
 }
