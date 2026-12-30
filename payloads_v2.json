@@ -5,15 +5,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.15.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.15.elf",
+      "filename": "ps5upload_v14.0.18.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.18.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-29",
-      "version": "v14.0.15",
+      "last_update": "2026-12-30",
+      "version": "v14.0.18",
       "category": "Networking & Servers",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -29,6 +29,62 @@
       "category": "Loaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
+    },
+    {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "NeoEnabler_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-29",
+      "version": "v0.9.0",
+      "category": "Games",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.1.0.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-29",
+      "version": "v1.1.0",
+      "category": "System & Jailbreak",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "ps4mount",
+      "name": "ps4mount",
+      "filename": "ps4mount_v0.8.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.1.elf",
+      "source": "https://github.com/gasb07/ps4mount/releases",
+      "source_direct": "https://github.com/gasb07/ps4mount/releases/download/v0.8.1/ps4mount.elf",
+      "description": "Play PS4 fake PKGs on a jailbroken PS5 straight from a USB drive, without installing them.",
+      "last_update": "2026-12-29",
+      "version": "v0.8.1",
+      "category": "Games",
+      "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
+      "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
+    },
+    {
+      "id": "ps5-date-time-sync",
+      "name": "ps5-date-time-sync",
+      "filename": "ps5-date-time-sync_v1.1.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.1.0.elf",
+      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+      "description": "Automatically restores the system date and time using public NTP servers",
+      "last_update": "2026-12-29",
+      "version": "v1.1.0",
+      "category": "Utilities & Tools",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
       "id": "garlic-savemgr",
@@ -127,20 +183,6 @@
       "category": "Games",
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.8.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.8.1.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-27",
-      "version": "v0.8.1",
-      "category": "Games",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "pswloader",
@@ -285,20 +327,6 @@
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta10.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta10.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
-      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-21",
-      "version": "v1.0.0-beta10",
-      "category": "System & Jailbreak",
-      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
       "id": "ftpsrv",
       "name": "ftpsrv",
       "filename": "ftpsrv_v0.23.elf",
@@ -397,20 +425,6 @@
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
-      "id": "ps4mount",
-      "name": "ps4mount",
-      "filename": "ps4mount_v0.8.0.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.0.elf",
-      "source": "https://github.com/gasb07/ps4mount/releases",
-      "source_direct": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
-      "description": "Play PS4 fake PKGs on a jailbroken PS5 straight from a USB drive, without installing them.",
-      "last_update": "2026-11-13",
-      "version": "v0.8.0",
-      "category": "Games",
-      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
-      "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
-    },
-    {
       "id": "liveshell",
       "name": "LiveShell",
       "filename": "LiveShell_v1.7.0.elf",
@@ -494,20 +508,6 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
-    },
-    {
-      "id": "ps5-date-time-sync",
-      "name": "ps5-date-time-sync",
-      "filename": "ps5-date-time-sync_v1.0.0.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
-      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
-      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-      "description": "Automatically restores the system date and time using public NTP servers",
-      "last_update": "2026-08-24",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
       "id": "websrv",
