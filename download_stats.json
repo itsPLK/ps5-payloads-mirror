@@ -1258,5 +1258,29 @@
   "ps5upload_v14.0.15.elf": {
     "download_count": 10575,
     "deleted_at": "2026-12-30"
+  },
+  "garlic-savemgr_v2.0.12.elf": {
+    "download_count": 13012,
+    "deleted_at": "2026-12-31"
+  },
+  "NeoEnabler_v0.9.0.elf": {
+    "download_count": 2160,
+    "deleted_at": "2026-12-31"
+  },
+  "ps5-disk-space-analyzer_v1.6.2.elf": {
+    "download_count": 21014,
+    "deleted_at": "2026-12-31"
+  },
+  "ps5-web-file-manager_v1.18.elf": {
+    "download_count": 75661,
+    "deleted_at": "2026-12-31"
+  },
+  "ps5upload_v14.0.18.elf": {
+    "download_count": 10074,
+    "deleted_at": "2026-12-31"
+  },
+  "zftpd_v1.8.1.elf": {
+    "download_count": 4947,
+    "deleted_at": "2026-12-31"
   }
 }
