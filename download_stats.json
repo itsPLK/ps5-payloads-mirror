@@ -1282,5 +1282,21 @@
   "zftpd_v1.8.1.elf": {
     "download_count": 4947,
     "deleted_at": "2026-12-31"
+  },
+  "etaHEN_2.5B.bin": {
+    "download_count": 262759,
+    "deleted_at": "2027-01-01"
+  },
+  "garlic-savemgr_v2.0.16.elf": {
+    "download_count": 5470,
+    "deleted_at": "2027-01-01"
+  },
+  "ps5upload_v14.0.21.elf": {
+    "download_count": 9820,
+    "deleted_at": "2027-01-01"
+  },
+  "PSWloader_v1.4.22.elf": {
+    "download_count": 4420,
+    "deleted_at": "2027-01-01"
   }
 }
