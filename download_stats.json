@@ -1298,5 +1298,21 @@
   "PSWloader_v1.4.22.elf": {
     "download_count": 4420,
     "deleted_at": "2027-01-01"
+  },
+  "garlic-savemgr_v2.0.20.elf": {
+    "download_count": 5669,
+    "deleted_at": "2027-01-02"
+  },
+  "NeoEnabler_v0.9.1.elf": {
+    "download_count": 3362,
+    "deleted_at": "2027-01-02"
+  },
+  "ps5-dump-forge_v0.7.3.elf": {
+    "download_count": 8629,
+    "deleted_at": "2027-01-02"
+  },
+  "ps5upload_v14.0.23.elf": {
+    "download_count": 9984,
+    "deleted_at": "2027-01-02"
   }
 }
